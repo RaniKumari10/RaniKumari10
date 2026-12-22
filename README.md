@@ -8,7 +8,7 @@
 
 - 🌱 I'm currently in the process of acquiring expertise in **Python, Machine Learning, Statistics, SQL, Power BI and Web Scrapping.**
 
-- 📫 Connect with me on [![LinkedIn](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEA…AAAAAAAAAAAAAAAAAEPAH+MFo86DxACQAAAAASUVORK5CYII=)](https://www.linkedin.com/in/rani-kumari-data-scientists/) for professional networking 🌐
+- 📫 Connect with me on [![LinkedIn](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEA…AAAAAAAAAAAAAAAAAEPAH+MFo86DxACQAAAAASUVORK5CYII=)](https://www.linkedin.com/in/rani-kumari-/) for professional networking 🌐
 
 
 <h3 align="left">Programming languages and tools:</h3>
